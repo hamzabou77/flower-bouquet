@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#09070b" />
+  <title>A Little Bouquet for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <div class="ambient"></div>
+  <main class="page">
+    <header class="topline"><span class="tiny-star">✦</span> A GIFT MADE OF LIGHT <span class="tiny-star">✦</span></header>
+    <section class="hero">
+      <div class="eyebrow">JUST FOR YOU</div>
+      <h1>A little bouquet<br><em>with a little magic.</em></h1>
+      <p class="intro">A keepsake that blooms forever.</p>
+    </section>
+    <section class="stage-wrap" aria-label="Interactive 3D flower bouquet">
+      <div id="stage"></div>
+      <div class="stage-glow"></div>
+      <div class="hint"><span class="gesture">↔</span> DRAG TO TURN <span class="dot">·</span> PINCH TO ZOOM</div>
+    </section>
+    <footer>
+      <div class="footer-rule"></div>
+      <p>MADE WITH LOVE <span>✦</span> KEEP THIS LITTLE MOMENT</p>
+      <div class="controls">
+        <button id="spin" type="button">↻ &nbsp; Auto rotate</button>
+        <button id="replay" type="button">✧ &nbsp; Replay sparkle</button>
+      </div>
+    </footer>
+  </main>
+  <script type="module" src="bouquet.js"></script>
+</body>
+</html>
